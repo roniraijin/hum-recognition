@@ -1,0 +1,13 @@
+torch
+torchaudio
+librosa
+soundfile
+numpy
+scipy
+scikit-learn
+fastapi
+uvicorn
+python-multipart
+faiss-cpu
+matplotlib
+os
